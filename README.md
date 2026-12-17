@@ -2,7 +2,7 @@ University of Zagreb, Faculty of Electrical Engineering and Computing
 
 ## Stress Detection in Social Media
 
-##### Fani Sentinella-Jerbić, Dorian Smoljan, Vladimir Rzaev, 2022
+##### Dorian Smoljan, Fani Sentinella-Jerbić, Vladimir Rzaev, 2022
 
 Social media users are active more than ever, posting new content on daily basis. On the other hand, stress has become extremely prominent and easily observable at the same time. Given the data collected on Reddit and related work done on it, we built a system that would recognize posts riddled with stress markers, i.e., states of mental or emotional tension. Essentially, the system boils down to classifying whether a post displays aspects of stress or not.
 
